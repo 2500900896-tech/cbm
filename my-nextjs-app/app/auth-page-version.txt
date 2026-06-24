@@ -1,0 +1,1 @@
+Created auth state with Navbar login/register/logout flow using localStorage. Confirmed user should see Login/Register when unauthenticated and Logout/email when authenticated.

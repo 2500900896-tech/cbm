@@ -1,0 +1,14 @@
+import Link from "next/link";
+
+export default function Navbar() {
+  return (
+    <nav>
+      <Link href="/dashboard">Dashboard</Link> |
+      <Link href="/presenters"> Presenters</Link> |
+      <Link href="/programs"> Programs</Link> |
+      <Link href="/articles"> Articles</Link> |
+      <Link href="/media"> Media</Link> |
+      <Link href="/login"> Logout</Link>
+    </nav>
+  );
+}

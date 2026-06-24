@@ -1,0 +1,14 @@
+export default function Dashboard() {
+  return (
+    <div>
+      <h1>CBM Radio Admin Dashboard</h1>
+
+      <div>
+        <h3>Total Presenters: 40</h3>
+        <h3>Total Programs: 40</h3>
+        <h3>Total Articles: 50</h3>
+        <h3>Total Media Files: 100</h3>
+      </div>
+    </div>
+  );
+}
